@@ -1,0 +1,17 @@
+<idea-plugin>
+    <id>com.beardedbear.bearded-icons</id>
+    <name>Bearded Icons</name>
+    <vendor>BeardedBear</vendor>
+    <description><![CDATA[
+        <p>File and folder icons for JetBrains IDEs, ported from the Bearded Icons VS Code theme.</p>
+        <p>Provides Bearded Icons mappings for file names, extensions, file types, and directories.</p>
+        <p>Icon artwork and mappings are from BeardedBear and are distributed under GPL-3.0.</p>
+    ]]></description>
+
+    <idea-version since-build="242"/>
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <fileIconProvider implementation="com.beardedbear.icons.BeardedFileIconProvider"/>
+    </extensions>
+</idea-plugin>
